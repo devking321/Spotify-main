@@ -40,7 +40,7 @@ function formatTime(totalSeconds) {
 //FETCH SONGS
 
 async function getSongs() {
-  const res = await fetch("/songs.json");
+  const res = await fetch("songs.json");
   return await res.json();
 }
 
