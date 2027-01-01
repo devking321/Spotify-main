@@ -254,7 +254,7 @@ main {
   justify-content: space-evenly;
   align-items: center;
   padding: 4px;
-  margin-bottom:2vh;
+  margin-bottom:3vh;
 }
 
 
@@ -285,7 +285,7 @@ text-align: center;
   border-radius: 56px;
   background-color: white;
   position: absolute;
-  bottom: 15%;
+  bottom: 20%;
   cursor: pointer;
 }
 
