@@ -84,7 +84,7 @@
         cursor: pointer;
     }
 
-    .playbar{
+   .right-bottom .playbar{
          position: absolute;
   bottom: 6vh;
     }
