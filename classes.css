@@ -87,7 +87,8 @@
 
     .right-bottom .playbar {
         position: absolute;
-        bottom: 6vh;
+        bottom: 3vh;
+        height:14%;
     }
 
 }
