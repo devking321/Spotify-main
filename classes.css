@@ -1,0 +1,118 @@
+.white{
+    color: white;
+}
+.grey{
+    color: grey;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Scrollbar track */
+::-webkit-scrollbar-track {
+    background: #121212;
+}
+
+/* Scrollbar thumb */
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 10px;
+    border: 2px solid #121212;
+}
+
+/* Thumb on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.cp{
+    cursor: pointer;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.fontsize{
+    font-size: 12px;
+}
+
+
+
+
+@media (max-width:1050px){
+  .left-side{
+    position: absolute;
+    left: -100%;
+    z-index: 1;
+    transition: all 0.2s ease;
+    width: 53%;
+    }
+
+
+    .right-side{
+      width: 99%;
+    }
+
+      .card-container{
+        justify-content: center;
+      }
+
+    .card-container .card {
+      width: 26vw;
+    }
+
+    .nav{
+        display: flex;
+    }
+
+    .nav .hamburger{
+        display: block;
+        cursor: pointer;
+        margin-right: 33%;
+    }
+
+    .close{
+        display: block;
+        position: absolute;
+        top: 1%;
+        right: 5%;
+        border: 1px solid black;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .playbar{
+        height: 12vh;
+    }
+
+}
+
+
+@media (max-width:550px) {
+    .left-side{
+        width: 99%;
+    }
+
+    .left-top{
+        height: 15%;
+    }
+
+    .left-bottom{
+        height: 84.3%;
+    }
+
+    
+    .card-container .card {
+      width: 45vw;
+    }
+}
+
+@media (max-width:400px){
+
+     .card-container .card {
+      width: 80vw;
+    }
+}
